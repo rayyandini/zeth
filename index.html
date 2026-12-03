@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-ed="white">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayyan Al'dini — Zeth</title>
+  <meta name="description" content="Rayyan Al'dini — founder of Zeth, software developer and engineer in Amman, Jordan. SaaS websites, online stores and brand sites.">
+  <meta name="theme-color" content="#ede5d8">
+  <meta property="og:title" content="Rayyan Al'dini — Zeth">
+  <meta property="og:description" content="Software developer & engineer. Founder of Zeth, Amman.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231a1511'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='%23ede5d8' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Pick the saved edition before the page paints, so there is no flash -->
+  <script>
+    try {
+      var saved = localStorage.getItem('ed');
+      var dark = matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.ed = saved || (dark ? 'black' : 'white');
+    } catch (e) {}
+  </script>
+</head>
+
+<body id="top">
+
+  <!-- Moving grid background -->
+  <div class="grid" aria-hidden="true"></div>
+  <div class="grid grid--hot" aria-hidden="true"></div>
+
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Home">R</a>
+
+    <button class="k-btn" id="openPalette" type="button" aria-haspopup="dialog">
+      <kbd>Ctrl</kbd><kbd>K</kbd><span class="k-btn__menu">Menu</span>
+    </button>
+
+    <div class="header__right">
+      <div class="edition" role="group" aria-label="Edition">
+        <button type="button" data-v="white" aria-pressed="false"><i></i><span>White</span></button>
+        <button type="button" data-v="black" aria-pressed="false"><i></i><span>Black</span></button>
+      </div>
+      <a class="contact-link" href="#contact">CONTACT</a>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="band hero">
+      <svg class="hero__art" viewBox="0 0 640 520" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M70 360h400l40 60H30z"/>
+        <rect x="100" y="120" width="340" height="240" rx="12"/>
+        <rect x="118" y="138" width="304" height="204" rx="4"/>
+        <path d="M140 170h70M140 196h130M160 222h90M160 248h150M140 274h60M140 300h110"/>
+        <path d="M226 170h40M290 196h50M262 248h30" stroke-dasharray="2 8"/>
+        <path d="M200 420h140"/>
+        <rect x="470" y="190" width="130" height="260" rx="22"/>
+        <rect x="482" y="204" width="106" height="232" rx="14"/>
+        <path d="M520 214h30"/>
+        <path d="M505 300c10-30 20-30 30 0s20 30 30 0"/>
+        <circle cx="535" cy="360" r="22"/>
+        <path d="M500 410h70"/>
+        <path d="M460 70l40-20 40 20v46l-40 20-40-20z"/>
+        <path d="M500 50v46m-40-26 40 26 40-26"/>
+        <path d="M40 140c30-40 80-50 110-20" stroke-dasharray="4 10"/>
+      </svg>
+
+      <div class="lbl fade">~/rayyan — founder of Zeth, Amman</div>
+
+      <h1>
+        <span class="line"><span>Software</span></span>
+        <span class="line"><span>developer &amp;</span></span>
+        <span class="line"><span>engineer.</span></span>
+      </h1>
+
+      <div class="fade">
+        <div class="who">
+          <b>Rayyan Al'dini</b>
+          <span>Founder / Engineer / Software developer</span>
+          <span>Amman, Jordan</span>
+        </div>
+
+        <p class="bio">
+          Founder, software engineer, and business owner in Amman, Jordan. I run <b>Zeth</b>,
+          my company, where I build SaaS websites, online stores and brand sites end to end —
+          from the first Figma frame to checkout. Everything on this page was built by Zeth.
+        </p>
+
+        <div class="chips">
+          <span class="chip"><i class="dot"></i>Running Zeth</span>
+          <span class="chip">Whooplo — live</span>
+          <span class="chip">Studying at ASU</span>
+          <span class="chip">Updated Dec 2026</span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== ZETH ===================== -->
+    <section class="band zeth" id="zeth">
+      <div>
+        <div class="lbl">~/zeth</div>
+        <div class="zeth__mark">Zeth</div>
+      </div>
+
+      <div>
+        <p>Zeth is my company. It's where the client work and my own products get made — design, code, launch and the support after.</p>
+        <p>Whooplo and Arts Plans both came out of Zeth. When you hire Zeth, you work with the person who builds it.</p>
+        <ul>
+          <li>SaaS websites</li>
+          <li>E-commerce</li>
+          <li>Brand &amp; portfolio sites</li>
+          <li>UI/UX in Figma</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- ===================== CURRENTLY BUILDING ===================== -->
+    <section class="band" id="now">
+      <div class="lbl">~/now</div>
+      <h2><span class="hl">Selected work.</span></h2>
+
+      <div class="cards">
+        <a class="card" href="#whooplo">
+          <span class="lbl">Business · by Zeth</span>
+          <h3>Whooplo</h3>
+          <p>Online store for WHOOP and Fitbit straps, delivered across Jordan.</p>
+          <div class="card__foot"><span>whooplo.com</span><span class="pill pill--live">Live</span></div>
+        </a>
+
+        <a class="card" href="#artsplans">
+          <span class="lbl">Client site · by Zeth</span>
+          <h3>Arts Plans</h3>
+          <p>Website for an interior design studio in Amman, with a before-and-after slider.</p>
+          <div class="card__foot"><span>art-plan.netlify.app</span><span class="pill">Built</span></div>
+        </a>
+
+
+      </div>
+    </section>
+
+
+    <!-- ===================== WHOOPLO ===================== -->
+    <section class="band" id="whooplo">
+      <div class="lbl">~/work/whooplo</div>
+      <h2><span class="hl">Whooplo — straps, shipped across Jordan.</span></h2>
+
+      <div class="case">
+        <div class="case__text">
+          <p class="lead">Whooplo is my own store and the first in Jordan selling WHOOP and Fitbit straps. Zeth designed the brand, shot the products and built the store — then rebuilt it to feel premium on phone, iPad and desktop.</p>
+          <ul class="facts">
+            <li><span>Role</span>Founder — design, code, product, marketing</li>
+            <li><span>Catalogue</span>WHOOP 5.0 silicone and diamond fabric bands, Fitbit Air loops and bands</li>
+            <li><span>Store</span>Brand video slider, WHOOP and Fitbit pages, cart drawer, WhatsApp button</li>
+            <li><span>Checkout</span>Inside and outside Amman delivery, CliQ or cash on delivery</li>
+            <li><span>Built with</span>HTML, CSS, JavaScript, a products.js catalogue, Netlify</li>
+          </ul>
+          <a class="btn" href="https://www.whooplo.com" target="_blank" rel="noopener">Visit whooplo.com ↗</a>
+        </div>
+
+        <div class="case__media">
+          <div class="show" style="--ar: 1400 / 640; --pr: 557 / 716;">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">whooplo.com</span></div>
+              <div class="screen">
+                <img class="is-on" src="img/wh-d-whoop.webp" alt="Whooplo homepage on desktop showing the WHOOP slide">
+                <img src="img/wh-d-fitbit.webp" alt="Whooplo homepage on desktop showing the Fitbit Air slide">
+              </div>
+            </div>
+            <div class="phone">
+              <div class="screen">
+                <img class="is-on" src="img/wh-m-whoop.webp" alt="Whooplo on mobile, WHOOP slide">
+                <img src="img/wh-m-fitbit.webp" alt="Whooplo on mobile, Fitbit slide">
+              </div>
+            </div>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Whooplo screens">
+            <button type="button" role="tab" aria-selected="true">WHOOP</button>
+            <button type="button" role="tab" aria-selected="false">Fitbit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== ARTS PLANS ===================== -->
+    <section class="band" id="artsplans">
+      <div class="lbl">~/work/arts-plans</div>
+      <h2><span class="hl">Arts Plans — an interior studio, online.</span></h2>
+
+      <div class="case case--flip">
+        <div class="case__text">
+          <p class="lead">A website Zeth designed and built for Arts Plans, an interior design studio in Amman. The rooms are the hero: full-screen renders, a drag-to-compare before and after, and projects sorted by room.</p>
+          <ul class="facts">
+            <li><span>Client</span>Arts Plans — interior design, Amman</li>
+            <li><span>Home</span>Full-screen slider of finished rooms</li>
+            <li><span>Before / after</span>Drag the handle to see an empty shell turn into a finished room</li>
+            <li><span>Projects</span>Bedroom, living room, kitchen, dressing, bathroom and more</li>
+            <li><span>Contact</span>Form, WhatsApp, email and Instagram</li>
+          </ul>
+          <a class="btn" href="https://art-plan.netlify.app/#home" target="_blank" rel="noopener">Visit Arts Plans ↗</a>
+        </div>
+
+        <div class="case__media">
+          <div class="show" style="--ar: 800 / 455; --pr: 394 / 770;">
+            <div class="browser">
+              <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url">art-plan.netlify.app</span></div>
+              <div class="screen">
+                <img class="is-on" src="img/ap-home.webp" alt="Arts Plans homepage with a bedroom render">
+                <img src="img/ap-ba.webp" alt="Arts Plans before and after slider">
+                <img src="img/ap-projects.webp" alt="Arts Plans selected projects grid">
+              </div>
+            </div>
+            <div class="phone">
+              <div class="screen">
+                <img class="is-on" src="img/ap-mobile.webp" alt="Arts Plans on mobile">
+              </div>
+            </div>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Arts Plans screens">
+            <button type="button" role="tab" aria-selected="true">Home</button>
+            <button type="button" role="tab" aria-selected="false">Before / after</button>
+            <button type="button" role="tab" aria-selected="false">Projects</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="band" id="about">
+      <div class="lbl">~/about</div>
+      <h2><span class="hl">Who I am.</span></h2>
+
+      <div class="about">
+        <div>
+          <p>I'm Rayyan — a developer and founder from Amman. I like owning the whole thing: the idea, the design, the code, the launch, and the customer on WhatsApp asking where their order is.</p>
+          <p>I study at ASU in Amman. So far I've studied Java OOP, C++, databases and Python, plus web development with HTML, CSS, JavaScript and Bootstrap. I also use Git every day and I'm good at prompting AI tools to move faster.</p>
+          <p>Outside class I run Zeth and build real products for real people. I'm also learning UI/UX properly in Figma, because I want what I ship to look as good as it works.</p>
+          <div class="skills">
+            <span>Java · OOP</span><span>C++</span><span>Python</span><span>Databases</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+            <span>Git</span><span>AI prompting</span><span>Figma</span><span>Netlify</span>
+          </div>
+        </div>
+
+        <div class="kv">
+          <div><span>Company</span>Zeth — founder</div>
+          <div><span>Based in</span>Amman, Jordan</div>
+          <div><span>Studying</span>ASU, Amman</div>
+          <div><span>Builds</span>SaaS sites, e-commerce, brand sites</div>
+          <div><span>Languages</span>Java, C++, Python, JavaScript</div>
+          <div><span>Speaks</span>Arabic · English — and I build bilingual</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===================== PRINCIPLES ===================== -->
+    <section class="band" id="principles">
+      <div class="lbl">~/principles</div>
+      <h2><span class="hl">How Zeth builds.</span></h2>
+
+      <ol class="principles">
+        <li><b>Ship it, then sharpen it.</b><p>A live site teaches more than a perfect draft. Launch, listen, rebuild.</p></li>
+        <li><b>Mobile first, never mobile only.</b><p>Most visitors arrive on a phone, but it has to feel right on iPad and desktop too.</p></li>
+        <li><b>Arabic and English from day one.</b><p>Our customers read both, so the product speaks both.</p></li>
+        <li><b>Design is part of engineering.</b><p>Start in Figma so the code has something clear to be faithful to.</p></li>
+        <li><b>Keep it editable.</b><p>Content in one place, clean folders, so changing a price never means touching layout.</p></li>
+      </ol>
+    </section>
+
+
+    <!-- ===================== LOG ===================== -->
+    <section class="band" id="log">
+      <div class="lbl">~/log</div>
+      <h2><span class="hl">Operating history.</span></h2>
+
+      <table class="log">
+        <thead>
+          <tr><th>When</th><th>Type</th><th>Entry</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Now</td><td>Company</td><td>Running Zeth — every project on this page ships under it.</td></tr>
+          <tr><td>Nov 2026</td><td>Launch</td><td>whooplo.com goes live on its own domain.</td></tr>
+          <tr><td>Nov 2026</td><td>Study</td><td>Data Structures at ASU, starting with the Stack ADT.</td></tr>
+          <tr><td>Oct 2026</td><td>Build</td><td>Whooplo rebuilt from scratch: premium, mobile-first, cart drawer, CliQ and cash-on-delivery checkout.</td></tr>
+          <tr><td>2026</td><td>Client</td><td>Arts Plans website for an interior design studio in Amman.</td></tr>
+          <tr><td>Earlier</td><td>Build</td><td>Whooplo v1 on GitHub Pages with WhatsApp checkout and an Instagram launch plan.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="band contact" id="contact">
+      <div class="lbl">~/contact</div>
+      <h2><span class="hl">Got an idea?</span><br><span class="hl">Let Zeth build it.</span></h2>
+
+      <div class="links">
+        <a href="https://wa.me/962790130603" target="_blank" rel="noopener"><small>WhatsApp</small>+962 79 013 0603 ↗</a>
+        <a href="https://github.com/rayyandini" target="_blank" rel="noopener"><small>GitHub</small>github.com/rayyandini ↗</a>
+        <a href="https://www.whooplo.com" target="_blank" rel="noopener"><small>Whooplo</small>whooplo.com ↗</a>
+        <button type="button" id="copyNumber"><small>Quick copy</small>Copy my number</button>
+      </div>
+
+      <footer class="footer">
+        <span>© 2026 Zeth — Rayyan Al'dini, Amman</span>
+        <span>Press Ctrl K to jump anywhere</span>
+      </footer>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== COMMAND PALETTE (Ctrl K) ===================== -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command menu">
+    <div class="palette__box">
+      <div class="palette__search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="paletteInput" placeholder="Where to?" autocomplete="off" spellcheck="false" aria-label="Search">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="palette__list" id="paletteList"></div>
+      <div class="palette__foot">
+        <div><span>↑↓ move</span><span>↵ open</span></div>
+        <span>Zeth</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
