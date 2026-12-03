@@ -1,5 +1,7 @@
 # Zeth: Rayyan Al'dini's portfolio
 
+🌐 Live: [rayyandini.github.io/zeth](https://rayyandini.github.io/zeth/)
+
 Personal portfolio for **Rayyan Al'dini**, founder of **Zeth**, software developer and engineer in Amman, Jordan.
 
 ![White edition](docs/white.webp)
